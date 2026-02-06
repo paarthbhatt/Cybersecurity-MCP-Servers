@@ -30,11 +30,11 @@ logger = logging.getLogger("osint-server")
 mcp = FastMCP("osint")
 
 # Configuration - Load API keys from environment
-SHODAN_API_KEY = os.environ.get("SHODAN_API_KEY", "rLGC1ju82XIs52aJRtJUC3Z9JAAAWCj9")
-CENSYS_API_ID = os.environ.get("CENSYS_API_ID", "censys_LHK1LWgA_KCMB4nFSffoXanmvnCVYJMKS")
-CENSYS_API_SECRET = os.environ.get("CENSYS_API_SECRET", "censys_LHK1LWgA_KCMB4nFSffoXanmvnCVYJMKS")
-VIRUSTOTAL_API_KEY = os.environ.get("VIRUSTOTAL_API_KEY", "dc1c1b073547b225e8083c2d5d01d7dd041f624f0e1fc022a1347e905e69a51d")
-HIBP_API_KEY = os.environ.get("HIBP_API_KEY", "db192f959742455f98106687df692c68")
+SHODAN_API_KEY = os.environ.get("SHODAN_API_KEY", "")
+CENSYS_API_ID = os.environ.get("CENSYS_API_ID", "")
+CENSYS_API_SECRET = os.environ.get("CENSYS_API_SECRET", "")
+VIRUSTOTAL_API_KEY = os.environ.get("VIRUSTOTAL_API_KEY", "")
+HIBP_API_KEY = os.environ.get("HIBP_API_KEY", "")
 
 # Extended timeouts for robust operations
 DEFAULT_TIMEOUT = 120
